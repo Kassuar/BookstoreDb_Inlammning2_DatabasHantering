@@ -1,0 +1,13 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace BookstoreDb.Models;
+
+public partial class Publisher
+{
+    public int PublisherId { get; set; }
+
+    public string Name { get; set; } = null!;
+
+    public string? Country { get; set; }
+}
